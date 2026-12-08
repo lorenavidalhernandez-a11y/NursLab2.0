@@ -1,0 +1,1 @@
+{"compilerOptions":{"module":"Preserve","moduleResolution":"bundler","noEmit":true,"noUncheckedIndexedAccess":true,"skipLibCheck":true,"strict":true,"target":"ES2022","types":["bun-types"],"verbatimModuleSyntax":true},"include":["server/**/*"]}
